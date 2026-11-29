@@ -20,7 +20,7 @@ const meta = scriptMeta(entry);
   </div>
   <div class="md:col-span-5">
     {meta.situation && <p class="line-clamp-3 text-sm leading-relaxed text-ash">{meta.situation}</p>}
-    <p class="eyebrow mt-4 !text-smoke">{meta.range?.split('.')[0] ?? `${meta.words} words`} · {meta.minutes} min</p>
+    <p class="eyebrow mt-4 !text-smoke">{meta.range?.split('.')[0] ?? `${meta.words}단어`} · {meta.minutes}분</p>
   </div>
   <span class="hidden text-right text-ash transition group-hover:translate-x-1 group-hover:text-brass md:col-span-1 md:block" aria-hidden="true">→</span>
 </a>

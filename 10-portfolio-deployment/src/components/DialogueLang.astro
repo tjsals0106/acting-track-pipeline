@@ -1,0 +1,10 @@
+---
+/** Marks the script's dialogue blocks (<pre>) with their original language; the commentary around them stays Korean. */
+interface Props {
+  lang: string;
+}
+const { lang } = Astro.props;
+const html = (await Astro.slots.render('default')).replace(/<pre(?=[\s>])/g, `<pre lang="${lang}"`);
+---
+
+<Fragment set:html={html} />

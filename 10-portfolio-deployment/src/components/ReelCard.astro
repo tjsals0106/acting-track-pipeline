@@ -17,7 +17,7 @@ const num = String(index + 1).padStart(2, '0');
   <div class="relative aspect-video overflow-hidden bg-ink-3 ring-1 ring-line">
     {id ? (
       <yt-facade data-id={id} data-title={reel.title} class="absolute inset-0 block">
-        <button type="button" class="absolute inset-0 h-full w-full cursor-pointer" aria-label={`Play ${reel.title}`}>
+        <button type="button" class="absolute inset-0 h-full w-full cursor-pointer" aria-label={`${reel.title} 재생`}>
           <img
             src={`https://i.ytimg.com/vi/${id}/hqdefault.jpg`}
             alt=""
@@ -34,7 +34,7 @@ const num = String(index + 1).padStart(2, '0');
     ) : (
       <div class="absolute inset-0 flex flex-col items-center justify-center gap-3 bg-[repeating-linear-gradient(135deg,transparent_0_14px,rgba(255,255,255,0.02)_14px_15px)]">
         <span class="font-display text-6xl font-light text-line">{num}</span>
-        <span class="eyebrow">Reel in edit</span>
+        <span class="eyebrow">편집 중</span>
       </div>
     )}
     <span class="pointer-events-none absolute left-3 top-3 font-mono text-[0.65rem] tracking-[0.25em] text-bone/70">{num}</span>
@@ -50,7 +50,7 @@ const num = String(index + 1).padStart(2, '0');
     </div>
     {reel.script && (
       <a href={url(`/scripts/${reel.script}/`)} class="shrink-0 font-mono text-[0.65rem] uppercase tracking-[0.25em] text-ash underline decoration-line underline-offset-4 hover:text-brass">
-        Script
+        대본
       </a>
     )}
   </div>

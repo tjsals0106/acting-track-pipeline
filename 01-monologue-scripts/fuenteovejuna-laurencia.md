@@ -4,11 +4,11 @@
 - Situation: The Comendador has kidnapped and assaulted her, and the men of the village council have done nothing; she shames them into rising.
 - Word count: about 334
 - Text source: Project Gutenberg eBook #60198, https://www.gutenberg.org/ebooks/60198, a volunteer transcription of *Fuente Ovejuna* (Colección Universal nos. 5-6, Madrid, 1919), a popular reprint that names no editor. Original spelling of that edition.
-- Rights: Lope de Vega died in 1635. The 1919 reprint names no editor and claims no editorial contribution, so only Lope's text is reproduced; it is long past the 70-year term in Korea. This is a source-based reading, not legal advice. No translation.
+- Rights: 로페 데 베가는 1635년에 사망했다. 1919년 재인쇄본에는 편집자 표기도 편집상의 기여 주장도 없어 로페의 텍스트만 옮겼으며, 한국의 저작권 보호기간 70년이 한참 지났다. 이는 출처에 근거한 해석이며 법률 자문이 아니다. 번역 없음.
 - Status: Backlog
 - Source: Lope de Vega, *Fuente Ovejuna*, Acto III (the edition prints no scene divisions).
 
-## Text
+## 대사
 
 ```text
 Por muchas razones,
@@ -84,6 +84,6 @@ aquel siglo de amazonas,
 eterno espanto del orbe.
 ```
 
-## What the speech does
+## 이 대사의 역할
 
-The speech is a prosecution. She strips the men of every category they hide behind: husband, father, noble, Spaniard, man. The insults escalate (sheep, hares, hens, half-men); keep the contempt specific, not shouted.
+이 대사는 기소다. 그녀는 남자들이 숨는 모든 범주, 남편, 아버지, 귀족, 스페인 사람, 남자를 하나씩 벗겨 낸다. 모욕은 점점 세진다(양, 토끼, 암탉, 반쪽짜리 남자). 경멸은 외치지 말고 구체적으로 유지하라.

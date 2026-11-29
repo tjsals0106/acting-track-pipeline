@@ -9,7 +9,7 @@ export interface Reel {
 
 /**
  * Paste any YouTube link (watch, youtu.be, shorts, embed) or an 11-character ID into `youtube`.
- * Leave it empty to show the card as "in edit". `script` links to a file id in 01-monologue-scripts.
+ * Leave it empty to keep the reel off the site until the video is ready. `script` links to a file id in 01-monologue-scripts.
  */
 export const reels: Reel[] = [
   {

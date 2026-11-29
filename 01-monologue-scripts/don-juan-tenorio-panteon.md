@@ -4,11 +4,11 @@
 - Situation: Secretly back in Seville at night, he visits the pantheon his father built over the victims of his duels, and speaks to the statue of Doña Inés, the one love of his life.
 - Word count: about 419
 - Text source: scanned printing of *Don Juan Tenorio* (Galería Dramática, Madrid, 1905, no editor named), digitized on the Internet Archive (identifier donjuantenoriodr00zorr_0); OCR text with obvious scanning errors corrected. Original spelling.
-- Rights: Zorrilla died in 1893, past the 70-year term in Korea; the 1905 printing names no editor and claims no editorial contribution. This is a source-based reading, not legal advice. No translation.
+- Rights: 소리야는 1893년에 사망해 한국의 저작권 보호기간 70년이 지났다. 1905년 인쇄본에는 편집자 표기도 편집상의 기여 주장도 없다. 이는 출처에 근거한 해석이며 법률 자문이 아니다. 번역 없음.
 - Status: Backlog
 - Source: José Zorrilla, *Don Juan Tenorio*, Parte segunda, Acto I, Escena III.
 
-## Text
+## 대사
 
 ```text
 Mi buen padre empleó en esto
@@ -99,6 +99,6 @@ no mantiene su escultura!
 fué creación de mi afán?
 ```
 
-## What the speech does
+## 이 대사의 역할
 
-The only scene where Don Juan drops the performance. The mockery ("buena sepultura os di") curdles into memory; by the time he addresses the marble he is speaking to a person, not a statue. The shiver at the end belongs to him, not to the audience.
+돈 후안이 연기를 내려놓는 유일한 장면이다. 조롱("buena sepultura os di")은 기억으로 변해 가고, 대리석에 말을 걸 즈음에는 석상이 아니라 한 사람에게 말하고 있다. 마지막의 전율은 관객이 아니라 그의 것이다.

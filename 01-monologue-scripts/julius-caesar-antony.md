@@ -4,11 +4,11 @@
 - Situation: At Caesar's funeral, with the killers listening, he has been allowed to speak on the condition that he does not attack them.
 - Word count: about 268
 - Text source: Project Gutenberg eBook #47715 (Vol. 7), https://www.gutenberg.org/ebooks/47715, a volunteer transcription of the Cambridge Edition of the Works of William Shakespeare (1863-66), edited by William George Clark and William Aldis Wright. Original spelling and punctuation of that edition. Line numbers, footnote markers and speaker labels removed.
-- Rights: Shakespeare died in 1616. The editors of the Cambridge Edition died in 1878 (Clark) and 1914 (Wright), so the edition is also past the 70-year term in Korea; the Gutenberg file is a typed copy of that printed text, with no added or modernized wording. This is a source-based reading, not legal advice. No translation.
+- Rights: 셰익스피어는 1616년에 사망했다. 케임브리지판의 편집자들은 1878년(Clark)과 1914년(Wright)에 사망해 이 판본도 한국의 저작권 보호기간 70년이 지났다. 구텐베르크 파일은 그 인쇄본을 그대로 입력한 것으로, 덧붙이거나 현대화한 표현이 없다. 이는 출처에 근거한 해석이며 법률 자문이 아니다. 번역 없음.
 - Status: Backlog
 - Source: William Shakespeare, *Julius Caesar*, Act III, Scene II.
 
-## Text
+## 대사
 
 ```text
 Friends, Romans, countrymen, lend me your ears;
@@ -48,6 +48,6 @@ My heart is in the coffin there with Cæsar,
 And I must pause till it come back to me.
 ```
 
-## What the speech does
+## 이 대사의 역할
 
-Antony says "honourable man" until it stops meaning anything. Each repeat should land harder and more bitter than the one before. The pause at the end is the plan working.
+안토니는 "honourable man"이 아무 의미도 없어질 때까지 반복한다. 반복할 때마다 앞보다 더 세고 더 쓰라리게 꽂혀야 한다. 마지막의 멈춤은 계획이 먹혀드는 순간이다.

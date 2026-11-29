@@ -4,11 +4,11 @@
 - Situation: He is talking to Achilles, who has stopped fighting, and wants him to see how quickly fame is forgotten.
 - Word count: about 266
 - Text source: Project Gutenberg eBook #49007 (Vol. 6), https://www.gutenberg.org/ebooks/49007, a volunteer transcription of the Cambridge Edition of the Works of William Shakespeare (1865), edited by William George Clark and William Aldis Wright. Original spelling and punctuation of that edition. Line numbers, footnote markers and speaker labels removed.
-- Rights: Shakespeare died in 1616. The editors of the Cambridge Edition died in 1878 (Clark) and 1914 (Wright), so the edition is also past the 70-year term in Korea; the Gutenberg file is a typed copy of that printed text, with no added or modernized wording. This is a source-based reading, not legal advice. No translation.
+- Rights: 셰익스피어는 1616년에 사망했다. 케임브리지판의 편집자들은 1878년(Clark)과 1914년(Wright)에 사망해 이 판본도 한국의 저작권 보호기간 70년이 지났다. 구텐베르크 파일은 그 인쇄본을 그대로 입력한 것으로, 덧붙이거나 현대화한 표현이 없다. 이는 출처에 근거한 해석이며 법률 자문이 아니다. 번역 없음.
 - Status: Backlog
 - Source: William Shakespeare, *Troilus and Cressida*, Act III, Scene III.
 
-## Text
+## 대사
 
 ```text
 Time hath, my lord, a wallet at his back
@@ -48,6 +48,6 @@ And give to dust that is a little gilt
 More laud than gilt o'er-dusted.
 ```
 
-## What the speech does
+## 이 대사의 역할
 
-Ulysses persuades with pictures: a wallet, a rusty mail, a tide, a host at the door. Pick one clear action for each picture and let the argument build toward the warning in the last lines.
+율리시스는 그림으로 설득한다. 자루, 녹슨 갑옷, 밀물, 문간의 주인. 그림마다 분명한 행동 하나를 고르고, 논증이 마지막 줄의 경고를 향해 쌓이게 하라.

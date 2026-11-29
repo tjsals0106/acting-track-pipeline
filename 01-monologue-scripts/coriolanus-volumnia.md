@@ -4,11 +4,11 @@
 - Situation: Her son is leading an enemy army against Rome. She has come to his camp with his wife and child to stop him.
 - Word count: about 391
 - Text source: Project Gutenberg eBook #49007 (Vol. 6), https://www.gutenberg.org/ebooks/49007, a volunteer transcription of the Cambridge Edition of the Works of William Shakespeare (1865), edited by William George Clark and William Aldis Wright. Original spelling and punctuation of that edition. Line numbers, footnote markers and speaker labels removed.
-- Rights: Shakespeare died in 1616. The editors of the Cambridge Edition died in 1878 (Clark) and 1914 (Wright), so the edition is also past the 70-year term in Korea; the Gutenberg file is a typed copy of that printed text, with no added or modernized wording. This is a source-based reading, not legal advice. No translation.
+- Rights: 셰익스피어는 1616년에 사망했다. 케임브리지판의 편집자들은 1878년(Clark)과 1914년(Wright)에 사망해 이 판본도 한국의 저작권 보호기간 70년이 지났다. 구텐베르크 파일은 그 인쇄본을 그대로 입력한 것으로, 덧붙이거나 현대화한 표현이 없다. 이는 출처에 근거한 해석이며 법률 자문이 아니다. 번역 없음.
 - Status: Backlog
 - Source: William Shakespeare, *Coriolanus*, Act V, Scene III.
 
-## Text
+## 대사
 
 ```text
 Nay, go not from us thus.
@@ -60,6 +60,6 @@ Does reason our petition with more strength
 Than thou hast to deny 't.
 ```
 
-## What the speech does
+## 이 대사의 역할
 
-Volumnia moves from reasoning to pressure to guilt. He does not answer, so she keeps raising the cost. Watch for the moment she stops asking and takes the next step of kneeling.
+볼럼니아는 설득에서 압박으로, 다시 죄책감으로 옮겨 간다. 아들이 대답하지 않으니 그녀는 대가를 계속 높인다. 부탁을 멈추고 무릎을 꿇는 다음 단계로 넘어가는 순간을 찾아라.

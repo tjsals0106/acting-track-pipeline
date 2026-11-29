@@ -4,11 +4,11 @@
 - Situation: The morning before Agincourt, outnumbered, when Westmoreland wishes for more men.
 - Word count: about 408
 - Text source: Project Gutenberg eBook #50095 (Vol. 4), https://www.gutenberg.org/ebooks/50095, a volunteer transcription of the Cambridge Edition of the Works of William Shakespeare (1863-66), edited by William George Clark and William Aldis Wright. Original 1863-66 spelling and punctuation. Line numbers, footnote markers and speaker labels removed.
-- Rights: Shakespeare died in 1616. The editors of the 1863-66 Cambridge Edition died in 1878 (Clark), 1884 (Glover) and 1914 (Wright), so the edition is also past the 70-year term in Korea; the Gutenberg file is a typed copy of that printed text, with no added or modernized wording. This is a source-based reading, not legal advice. No translation. Modernized-spelling Gutenberg editions are NOT used here because their print source is not stated.
+- Rights: 셰익스피어는 1616년에 사망했다. 1863-66년 케임브리지판의 편집자들은 1878년(Clark), 1884년(Glover), 1914년(Wright)에 사망해 이 판본도 한국의 저작권 보호기간 70년이 지났다. 구텐베르크 파일은 그 인쇄본을 그대로 입력한 것으로, 덧붙이거나 현대화한 표현이 없다. 이는 출처에 근거한 해석이며 법률 자문이 아니다. 번역 없음. 현대 철자로 바꾼 구텐베르크 판본은 인쇄 원본이 밝혀져 있지 않아 쓰지 않았다.
 - Status: Backlog
 - Source: William Shakespeare, *Henry V*, Act IV, Scene III.
 
-## Text
+## 대사
 
 ```text
 What's he that wishes so?
@@ -63,6 +63,6 @@ And hold their manhoods cheap whiles any speaks
 That fought with us upon Saint Crispin's day.
 ```
 
-## What the speech does
+## 이 대사의 역할
 
-Before a battle where his army is outnumbered, the king refuses extra men and tells the camp that those who fight will be honored for the rest of their lives. A speech for a crowd; he is selling courage.
+수적으로 열세인 전투를 앞두고, 왕은 병력 증원을 거부하며 싸우는 자들은 평생 영예를 누릴 것이라고 진영에 말한다. 군중을 위한 대사다. 그는 용기를 팔고 있다.

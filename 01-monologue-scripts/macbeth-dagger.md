@@ -4,11 +4,11 @@
 - Situation: Alone at night in Inverness castle, on his way to murder the sleeping king.
 - Word count: about 263
 - Text source: Project Gutenberg eBook #47715 (Vol. 7), https://www.gutenberg.org/ebooks/47715, a volunteer transcription of the Cambridge Edition of the Works of William Shakespeare (1863-66), edited by William George Clark and William Aldis Wright. Original 1863-66 spelling and punctuation. Line numbers, footnote markers and speaker labels removed.
-- Rights: Shakespeare died in 1616. The editors of the 1863-66 Cambridge Edition died in 1878 (Clark), 1884 (Glover) and 1914 (Wright), so the edition is also past the 70-year term in Korea; the Gutenberg file is a typed copy of that printed text, with no added or modernized wording. This is a source-based reading, not legal advice. No translation. Modernized-spelling Gutenberg editions are NOT used here because their print source is not stated.
+- Rights: 셰익스피어는 1616년에 사망했다. 1863-66년 케임브리지판의 편집자들은 1878년(Clark), 1884년(Glover), 1914년(Wright)에 사망해 이 판본도 한국의 저작권 보호기간 70년이 지났다. 구텐베르크 파일은 그 인쇄본을 그대로 입력한 것으로, 덧붙이거나 현대화한 표현이 없다. 이는 출처에 근거한 해석이며 법률 자문이 아니다. 번역 없음. 현대 철자로 바꾼 구텐베르크 판본은 인쇄 원본이 밝혀져 있지 않아 쓰지 않았다.
 - Status: Backlog
 - Source: William Shakespeare, *Macbeth*, Act II, Scene I.
 
-## Text
+## 대사
 
 ```text
 Is this a dagger which I see before me,
@@ -45,6 +45,6 @@ Hear it not, Duncan, for it is a knell
 That summons thee to heaven, or to hell.
 ```
 
-## What the speech does
+## 이 대사의 역할
 
-Alone before the murder, Macbeth sees a floating dagger and argues with his own imagination while the night and the bell push him toward the act. A speech of rising fear that tips into resolve.
+살인을 앞두고 홀로, 맥베스는 떠 있는 단검을 보고 자신의 상상과 다투는 사이 밤과 종소리가 그를 행동으로 떠민다. 커지는 공포가 결심으로 기우는 대사다.

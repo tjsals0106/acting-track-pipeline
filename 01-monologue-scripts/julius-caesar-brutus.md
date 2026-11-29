@@ -4,11 +4,11 @@
 - Situation: Just after the killing, he addresses the Roman crowd to justify it.
 - Word count: about 229
 - Text source: Project Gutenberg eBook #47715 (Vol. 7), https://www.gutenberg.org/ebooks/47715, a volunteer transcription of the Cambridge Edition of the Works of William Shakespeare (1863-66), edited by William George Clark and William Aldis Wright. Original spelling and punctuation of that edition. Line numbers, footnote markers and speaker labels removed.
-- Rights: Shakespeare died in 1616. The editors of the Cambridge Edition died in 1878 (Clark) and 1914 (Wright), so the edition is also past the 70-year term in Korea; the Gutenberg file is a typed copy of that printed text, with no added or modernized wording. This is a source-based reading, not legal advice. No translation.
+- Rights: 셰익스피어는 1616년에 사망했다. 케임브리지판의 편집자들은 1878년(Clark)과 1914년(Wright)에 사망해 이 판본도 한국의 저작권 보호기간 70년이 지났다. 구텐베르크 파일은 그 인쇄본을 그대로 입력한 것으로, 덧붙이거나 현대화한 표현이 없다. 이는 출처에 근거한 해석이며 법률 자문이 아니다. 번역 없음.
 - Status: Backlog
 - Source: William Shakespeare, *Julius Caesar*, Act III, Scene II.
 
-## Text
+## 대사
 
 ```text
 Romans, countrymen, and lovers! hear me for my cause,
@@ -33,6 +33,6 @@ that will not love his country? If any, speak; for him have
 I offended. I pause for a reply.
 ```
 
-## What the speech does
+## 이 대사의 역할
 
-Brutus argues like a man who has already convinced himself. Keep it clean and logical, with no heat. The risk is sounding too sure, so find the one place where he needs the crowd to agree.
+브루투스는 이미 스스로를 설득한 사람처럼 논증한다. 열기 없이 깔끔하고 논리적으로 유지하라. 위험은 지나치게 확신에 차 보이는 것이니, 그가 군중의 동의를 필요로 하는 한 지점을 찾아라.

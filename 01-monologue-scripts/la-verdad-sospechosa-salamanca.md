@@ -4,11 +4,11 @@
 - Situation: His father Don Beltrán has arranged a marriage for him in Madrid. To escape it, Don García claims he is already married, and invents on the spot an elaborate secret courtship in Salamanca: the play's famous "cuento", a lie so vivid his father believes it.
 - Word count: about 867
 - Text source: Internet Archive scan of *La verdad sospechosa* (Madrid, Imprenta de la Educación Pueril, 1850; the printing states it is reprinted from the 1634 author's edition, with scene divisions marked for the stage; no editor named; University of North Carolina at Chapel Hill copy, identifier laverdadsospecho00ruiz_1); OCR checked against the scanned page images, obvious scanning errors corrected. Original spelling.
-- Rights: Juan Ruiz de Alarcón died in 1639, past the 70-year term in Korea; the 1850 printing names no editor. This is a source-based reading, not legal advice. No translation.
+- Rights: 후안 루이스 데 알라르콘은 1639년에 사망해 한국의 저작권 보호기간 70년이 지났다. 1850년 인쇄본에는 편집자 표기가 없다. 이는 출처에 근거한 해석이며 법률 자문이 아니다. 번역 없음.
 - Status: Backlog
 - Source: Juan Ruiz de Alarcón y Mendoza, *La verdad sospechosa*, Acto II (scene with Don Beltrán).
 
-## Text
+## 대사
 
 ```text
 (Aparte: Agora os he menester,
@@ -203,6 +203,6 @@ por mejor tenerme muerto,
 que vivo y con mujer noble.
 ```
 
-## What the speech does
+## 이 대사의 역할
 
-The great set piece of Spanish Golden Age comedy: a liar cornered into performing his gift at full power. The invention escalates from a pretty girl glimpsed in a coach to a pistol shot, a siege, and a forced wedding, each disaster narrated with the relish of someone discovering the story as he tells it. Don Beltrán believes every word, which is the play's joke: the suspected truth.
+스페인 황금세기 희극의 대표적인 장면으로, 궁지에 몰린 거짓말쟁이가 자기 재능을 최대치로 발휘한다. 지어낸 이야기는 마차에서 언뜻 본 아름다운 아가씨에서 총성, 포위, 강제 결혼으로 커지고, 그는 이야기를 하면서 발견하는 사람처럼 신나게 각 재난을 풀어놓는다. 돈 벨트란이 한 마디도 빠짐없이 믿는다는 것이 이 극의 농담, 곧 '의심스러운 진실'이다.

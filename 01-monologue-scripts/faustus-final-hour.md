@@ -4,11 +4,11 @@
 - Situation: It is the last hour before midnight, when the devil will collect on the deal he made twenty-four years ago.
 - Word count: about 460
 - Text source: Project Gutenberg eBook #779, https://www.gutenberg.org/ebooks/779, a volunteer transcription of the 1604 quarto of Doctor Faustus as edited by the Rev. Alexander Dyce (his edition amends the text from the later quartos of 1616, 1624 and 1631). Original spelling and punctuation of that edition. Footnote markers, speaker labels and stage directions removed.
-- Rights: Christopher Marlowe died in 1593 and the editor, Alexander Dyce, died in 1869, so both are past the 70-year term in Korea; the Gutenberg file is a typed copy of that printed text, with no added or modernized wording. This is a source-based reading, not legal advice. No translation.
+- Rights: 크리스토퍼 말로는 1593년에, 편집자 Alexander Dyce는 1869년에 사망해 둘 다 한국의 저작권 보호기간 70년이 지났다. 구텐베르크 파일은 그 인쇄본을 그대로 입력한 것으로, 덧붙이거나 현대화한 표현이 없다. 이는 출처에 근거한 해석이며 법률 자문이 아니다. 번역 없음.
 - Status: Backlog
 - Source: Christopher Marlowe, *The Tragical History of Doctor Faustus* (1604 text), final scene.
 
-## Text
+## 대사
 
 ```text
 Ah, Faustus,
@@ -71,6 +71,6 @@ Ugly hell, gape not! come not, Lucifer!
 I'll burn my books!--Ah, Mephistophilis!
 ```
 
-## What the speech does
+## 이 대사의 역할
 
-A real-time countdown. The clock gives you the beats, so let the speech speed up as the time runs out. Faustus keeps bargaining with God, then with the earth, then with the devils.
+실시간 카운트다운이다. 시계가 비트를 주므로 시간이 줄어들수록 대사가 빨라지게 하라. 포스터스는 신과, 다음엔 땅과, 그다음엔 악마들과 계속 흥정한다.
