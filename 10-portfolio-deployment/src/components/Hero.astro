@@ -37,7 +37,7 @@ const hasReels = reels.some((r) => youtubeId(r.youtube));
     </div>
 
     {hasContact && (
-    <aside class="flex flex-col justify-end gap-8 md:col-span-4" id="contact" aria-label="Profile and contact">
+    <aside class="flex scroll-mt-24 flex-col justify-end gap-8 md:col-span-4" id="contact" aria-label="Profile and contact">
       {profile.stats.length > 0 && (
       <dl class="grid grid-cols-3 gap-4 border-t border-line pt-6 md:grid-cols-1 md:gap-6">
         {profile.stats.map((s) => (
