@@ -1,4 +1,5 @@
 import type { CollectionEntry } from 'astro:content';
+import { scriptsKo } from '../data/scripts-ko';
 
 export interface ScriptMeta {
   title: string;
@@ -13,6 +14,7 @@ export interface ScriptMeta {
   notes: { label: string; text: string }[];
   words: number;
   minutes: number;
+  lang: string;
 }
 
 const NOTE_FIELDS = ['text source', 'rights'];
@@ -38,9 +40,17 @@ export function scriptMeta(entry: CollectionEntry<'scripts'>): ScriptMeta {
   const spine = section(body, 'Spine');
   const text = section(body, 'Text') ?? body;
   const words = text.split(/\s+/).filter(Boolean).length;
+  const ko = scriptsKo[entry.id];
+  if (ko) {
+    for (const k of ['character', 'character, age, and status']) if (fields[k]) fields[k] = ko.character;
+    for (const k of ['situation', 'given circumstances']) if (fields[k]) fields[k] = ko.situation;
+    if (fields['range'] && ko.range) fields['range'] = ko.range;
+  }
+  if (fields['word count']) fields['word count'] = fields['word count'].replace(/^about\s+/i, '약 ');
+  if (fields['status'] === 'Backlog') fields['status'] = '대기';
   return {
-    title: rest ?? h1,
-    label: label ?? null,
+    title: ko?.title ?? rest ?? h1,
+    label: ko?.label ?? label ?? null,
     note,
     fields,
     character: fields['character'] ?? fields['character, age, and status'] ?? null,
@@ -51,6 +61,7 @@ export function scriptMeta(entry: CollectionEntry<'scripts'>): ScriptMeta {
     notes,
     words,
     minutes: Math.max(1, Math.round(words / 130)),
+    lang: ko?.lang ?? 'en',
   };
 }
 
