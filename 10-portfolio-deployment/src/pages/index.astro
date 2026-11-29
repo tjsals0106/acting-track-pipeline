@@ -28,9 +28,9 @@ const sectionIndex = (s: string) => String(order.indexOf(s) + 1).padStart(2, '0'
     <SectionHeader
       id="reels-title"
       index={sectionIndex('reels')}
-      eyebrow="Monologue reel"
-      title="Three registers, one take each."
-      lede="Short self-tapes from the daily practice. Each piece is cut to hold a single objective and a single turn."
+      eyebrow="독백 릴"
+      title="세 가지 결, 한 번씩의 테이크."
+      lede="매일 연습에서 찍은 짧은 셀프테이프입니다. 각 작품은 하나의 목표와 하나의 전환만 담도록 편집했습니다."
     />
     <div class="grid gap-x-8 gap-y-16 sm:grid-cols-2 lg:grid-cols-3">
       {readyReels.map((reel, i) => <ReelCard reel={reel} index={i} />)}
@@ -43,14 +43,14 @@ const sectionIndex = (s: string) => String(order.indexOf(s) + 1).padStart(2, '0'
       <SectionHeader
         id="scripts-title"
         index={sectionIndex('scripts')}
-        eyebrow="Script archive"
-        title="The text behind the take."
-        lede="Original practice monologues with spine and beat analysis, plus full-text public-domain speeches from the English and Spanish classical repertoire with sources and rights notes."
+        eyebrow="대본 아카이브"
+        title="테이크 뒤의 텍스트."
+        lede="척추와 비트 분석을 담은 창작 연습 독백과, 출처·저작권 정보를 함께 실은 영어·스페인어 고전 퍼블릭 도메인 대사 전문입니다."
       />
       <div class="border-b border-line">
         {featured.map((entry, i) => <ScriptCard entry={entry} index={i} />)}
       </div>
-      <a href={url('/scripts/')} class="eyebrow mt-10 inline-block underline decoration-line underline-offset-8 hover:text-brass">Open the full archive · {scripts.length} scripts →</a>
+      <a href={url('/scripts/')} class="eyebrow mt-10 inline-block underline decoration-line underline-offset-8 hover:text-brass">전체 아카이브 열기 · 대본 {scripts.length}편 →</a>
     </div>
   </section>
 
@@ -59,9 +59,9 @@ const sectionIndex = (s: string) => String(order.indexOf(s) + 1).padStart(2, '0'
     <SectionHeader
       id="voice-title"
       index={sectionIndex('voice')}
-      eyebrow="Voice & diction"
-      title="Breath, phonation, articulation."
-      lede="Raw takes from the vocal routine. Slow them down to hear the consonants."
+      eyebrow="발성·딕션"
+      title="호흡, 발성, 조음."
+      lede="발성 루틴의 원본 테이크입니다. 속도를 늦추면 자음이 또렷하게 들립니다."
     />
     <div class="border-b border-line md:ml-[25%]">
       {readyTakes.map((take, i) => <AudioPlayer take={take} index={i} />)}

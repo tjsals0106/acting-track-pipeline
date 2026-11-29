@@ -7,15 +7,15 @@ import { youtubeId } from '../lib/youtube';
 
 const hasContact = profile.links.some((l) => l.href) || profile.representation.length > 0 || profile.stats.length > 0;
 const items = [
-  reels.some((r) => youtubeId(r.youtube)) && { label: 'Reels', href: url('/#reels') },
-  { label: 'Scripts', href: url('/scripts/') },
-  audioTakes.some((t) => t.src) && { label: 'Voice', href: url('/#voice') },
-  hasContact && { label: 'Contact', href: url('/#contact') },
+  reels.some((r) => youtubeId(r.youtube)) && { label: '릴', href: url('/#reels') },
+  { label: '대본', href: url('/scripts/') },
+  audioTakes.some((t) => t.src) && { label: '보이스', href: url('/#voice') },
+  hasContact && { label: '연락처', href: url('/#contact') },
 ].filter((i): i is { label: string; href: string } => Boolean(i));
 ---
 
 <header class="fixed inset-x-0 top-0 z-40 border-b border-white/5 bg-ink/70 backdrop-blur-md">
-  <nav class="mx-auto flex max-w-7xl items-center justify-between gap-4 px-5 py-4 sm:gap-6 sm:px-6 md:px-10" aria-label="Primary">
+  <nav class="mx-auto flex max-w-7xl items-center justify-between gap-4 px-5 py-4 sm:gap-6 sm:px-6 md:px-10" aria-label="주 메뉴">
     <a href={url('/')} class="min-w-0 truncate font-display text-lg tracking-tight">
       {profile.name}<span class="text-brass">.</span>
     </a>
@@ -24,8 +24,8 @@ const items = [
         <li><a href={i.href} class="transition-colors hover:text-bone">{i.label}</a></li>
       ))}
       <li>
-        <button id="theme-toggle" type="button" aria-label="Toggle light or dark theme" class="-my-2 py-2 transition-colors hover:text-bone">
-          <span class="hidden dark:inline">Light</span><span class="dark:hidden">Dark</span>
+        <button id="theme-toggle" type="button" aria-label="라이트·다크 테마 전환" class="-my-2 py-2 transition-colors hover:text-bone">
+          <span class="hidden dark:inline">라이트</span><span class="dark:hidden">다크</span>
         </button>
       </li>
     </ul>

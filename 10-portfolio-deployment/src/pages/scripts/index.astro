@@ -8,13 +8,13 @@ import { sortScripts } from '../../lib/scripts';
 const scripts = sortScripts(await getCollection('scripts'));
 ---
 
-<Base title="Script archive" description="Original practice monologues and public-domain speeches with sources and rights notes.">
+<Base title="대본 아카이브" description="창작 연습 독백과 출처·저작권 정보를 갖춘 퍼블릭 도메인 대사 모음.">
   <section class="mx-auto max-w-7xl px-6 pt-36 pb-24 md:px-10 md:pt-44 md:pb-32">
     <SectionHeader
       index="02"
-      eyebrow="Script archive"
-      title="Monologue scripts"
-      lede={`${scripts.length} pieces from 01-monologue-scripts. Originals carry spine, beats, and run log; public-domain speeches carry full text with source and rights notes.`}
+      eyebrow="대본 아카이브"
+      title="독백 대본"
+      lede={`01-monologue-scripts의 대본 ${scripts.length}편입니다. 창작 독백에는 척추·비트·런 로그가, 퍼블릭 도메인 대사에는 전문과 출처·저작권 정보가 있습니다.`}
     />
     <div class="border-b border-line">
       {scripts.map((entry, i) => <ScriptCard entry={entry} index={i} />)}
@@ -23,6 +23,6 @@ const scripts = sortScripts(await getCollection('scripts'));
       href="https://github.com/tjsals0106/acting-track-pipeline/blob/main/01-monologue-scripts/links-copyrighted-scripts.md"
       class="eyebrow mt-10 inline-block underline decoration-line underline-offset-8 hover:text-brass"
       rel="noopener"
-    >In-copyright scripts: links only →</a>
+    >저작권이 있는 대본: 링크만 제공 →</a>
   </section>
 </Base>
