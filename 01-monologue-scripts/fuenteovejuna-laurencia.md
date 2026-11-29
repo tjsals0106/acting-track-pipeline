@@ -4,7 +4,7 @@
 - Situation: The Comendador has kidnapped and assaulted her, and the men of the village council have done nothing; she shames them into rising.
 - Word count: about 334
 - Text source: Project Gutenberg eBook #60198, https://www.gutenberg.org/ebooks/60198, a volunteer transcription of *Fuente Ovejuna* (Colección Universal nos. 5-6, Madrid, 1919), a popular reprint that names no editor. Original spelling of that edition.
-- Rights: Lope de Vega died in 1635. The 1919 reprint names no editor and claims no editorial contribution, so only Lope's text is reproduced; it is long past the 70-year term in Korea. This is a source-based reading, not legal advice. No translation.
+- Rights: 로페 데 베가는 1635년에 사망했다. 1919년 재인쇄본에는 편집자 표기도 편집상의 기여 주장도 없어 로페의 텍스트만 옮겼으며, 한국의 저작권 보호기간 70년이 한참 지났다. 이는 출처에 근거한 해석이며 법률 자문이 아니다. 번역 없음.
 - Status: Backlog
 - Source: Lope de Vega, *Fuente Ovejuna*, Acto III (the edition prints no scene divisions).
 

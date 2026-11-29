@@ -4,7 +4,7 @@
 - Situation: Secretly back in Seville at night, he visits the pantheon his father built over the victims of his duels, and speaks to the statue of Doña Inés, the one love of his life.
 - Word count: about 419
 - Text source: scanned printing of *Don Juan Tenorio* (Galería Dramática, Madrid, 1905, no editor named), digitized on the Internet Archive (identifier donjuantenoriodr00zorr_0); OCR text with obvious scanning errors corrected. Original spelling.
-- Rights: Zorrilla died in 1893, past the 70-year term in Korea; the 1905 printing names no editor and claims no editorial contribution. This is a source-based reading, not legal advice. No translation.
+- Rights: 소리야는 1893년에 사망해 한국의 저작권 보호기간 70년이 지났다. 1905년 인쇄본에는 편집자 표기도 편집상의 기여 주장도 없다. 이는 출처에 근거한 해석이며 법률 자문이 아니다. 번역 없음.
 - Status: Backlog
 - Source: José Zorrilla, *Don Juan Tenorio*, Parte segunda, Acto I, Escena III.
 

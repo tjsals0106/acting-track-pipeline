@@ -1,6 +1,6 @@
 # Sample: Cold Restraint
 
-Original practice monologue. Written for this track, not taken from any published play.
+창작 연습 독백. 이 트랙을 위해 쓴 것으로, 출간된 희곡에서 가져오지 않았다.
 
 - Character: Miriam, 50s, a hospital administrator
 - Situation: She is telling her adult son that she has already signed the papers to sell his childhood home. He has come to argue. She is calm and precise and does not want to be touched.

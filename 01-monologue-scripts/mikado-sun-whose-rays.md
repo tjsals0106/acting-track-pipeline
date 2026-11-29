@@ -4,7 +4,7 @@
 - Situation: On her wedding morning, Yum-Yum admires herself in the mirror and ranks herself with the sun and the moon. A self-love aria played perfectly straight.
 - Word count: about 133
 - Text source: *The Mikado* libretto ("Light Opera Librettos: English text and music of the principal airs", Boston: Oliver Ditson Company, c. 1890s, no editor named), digitized on the Internet Archive (identifier mikadolibrettoof00sulluoft); OCR text with obvious scanning errors corrected.
-- Rights: W. S. Gilbert died in 1911 and Arthur Sullivan in 1900; the reprint names no editor and claims no editorial contribution, so the words are long past the 70-year term in Korea. This is a source-based reading, not legal advice. No translation.
+- Rights: W. S. 길버트는 1911년에, 아서 설리번은 1900년에 사망했다. 재인쇄본에는 편집자 표기도 편집상의 기여 주장도 없어, 가사는 한국의 저작권 보호기간 70년이 한참 지났다. 이는 출처에 근거한 해석이며 법률 자문이 아니다. 번역 없음.
 - Status: Backlog
 - Source: W. S. Gilbert and Arthur Sullivan, *The Mikado*, Act II.
 

@@ -32,6 +32,7 @@ const FIELD_KO: Record<string, string> = {
   source: '출처',
   range: '범위',
 };
+const NOTE_KO: Record<string, string> = { 'text source': '텍스트 출처', rights: '저작권' };
 const facts = Object.entries(meta.fields).map(([k, v]) => [FIELD_KO[k] ?? k, v]);
 const linkify = (text: string) =>
   text.split(/(https?:\/\/[^\s,)]+)/).map((part, i) => ({ part, href: i % 2 ? part.replace(/\.$/, '') : null }));
@@ -82,7 +83,7 @@ const linkify = (text: string) =>
             <dl class="not-prose space-y-6">
               {meta.notes.map((n) => (
                 <div>
-                  <dt class="eyebrow !text-smoke">{n.label}</dt>
+                  <dt class="eyebrow !text-smoke">{NOTE_KO[n.label.toLowerCase()] ?? n.label}</dt>
                   <dd class="mt-2 text-sm leading-relaxed text-ash [overflow-wrap:anywhere]">
                     {linkify(n.text).map(({ part, href }) =>
                       href ? <a href={href} class="text-brass underline underline-offset-4" rel="noopener">{part}</a> : part,

@@ -4,7 +4,7 @@
 - Situation: Chained in his tower, he demands of heaven what crime he committed by being born, and measures himself against bird, beast, fish and stream.
 - Word count: about 307
 - Text source: Project Gutenberg eBook #54436, https://www.gutenberg.org/ebooks/54436, a volunteer transcription of *Teatro selecto de Calderón de la Barca*, vol. 1 (Biblioteca de Autores Españoles, Madrid: Luis Navarro, 1881), edited by Juan Eugenio Hartzenbusch. Original spelling of that edition. Footnote markers and speaker labels removed.
-- Rights: Calderón died in 1681; the editor Hartzenbusch died in 1880, so the edition is also past the 70-year term in Korea. The Gutenberg file is a typed copy of that printed text, with no added or modernized wording. This is a source-based reading, not legal advice. No translation.
+- Rights: 칼데론은 1681년에, 편집자 Hartzenbusch는 1880년에 사망해 이 판본도 한국의 저작권 보호기간 70년이 지났다. 구텐베르크 파일은 그 인쇄본을 그대로 입력한 것으로, 덧붙이거나 현대화한 표현이 없다. 이는 출처에 근거한 해석이며 법률 자문이 아니다. 번역 없음.
 - Status: Backlog
 - Source: Pedro Calderón de la Barca, *La vida es sueño*, Jornada I, Escena II.
 

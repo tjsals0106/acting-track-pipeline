@@ -1,6 +1,6 @@
 # Sample: Vulnerable Breakdown
 
-Original practice monologue. Written for this track, not taken from any published play.
+창작 연습 독백. 이 트랙을 위해 쓴 것으로, 출간된 희곡에서 가져오지 않았다.
 
 - Character: Teo, 20s, a line cook who has just been fired for a mistake that was not entirely his
 - Situation: He is alone in the walk-in fridge after closing, talking to himself, then to the one coworker who stayed behind.

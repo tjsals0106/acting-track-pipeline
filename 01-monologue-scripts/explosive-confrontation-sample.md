@@ -1,6 +1,6 @@
 # Sample: Explosive Confrontation
 
-Original practice monologue. Written for this track, not taken from any published play.
+창작 연습 독백. 이 트랙을 위해 쓴 것으로, 출간된 희곡에서 가져오지 않았다.
 
 - Character: Renata, 30s, a litigator
 - Situation: She is in her brother's office after finding out he has been hiding the family firm's losses for two years. She has just read the ledger he thought she would never see.

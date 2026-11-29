@@ -4,7 +4,7 @@
 - Situation: Alone at night in a Seville street, he has just promised a veiled woman to pass a letter to the Marqués de la Mota. Left alone, he opens it instead, reads Doña Ana's plea aloud, and is already savoring the new seduction.
 - Word count: about 221
 - Text source: Internet Archive scan of an anonymous popular printing (suelta) of *El burlador de Sevilla y convidado de piedra* (caption title, no place or printer named, catalogued as c.1800; University of North Carolina at Chapel Hill copy, identifier elburladordesevi00moli_2); OCR checked against the scanned page images, obvious scanning errors corrected. Original spelling.
-- Rights: Tirso de Molina died in 1648, past the 70-year term in Korea; the printing names no editor and contains no introduction or notes. This is a source-based reading, not legal advice. No translation.
+- Rights: 티르소 데 몰리나는 1648년에 사망해 한국의 저작권 보호기간 70년이 지났다. 이 인쇄본에는 편집자 표기가 없고 서문이나 주석도 없다. 이는 출처에 근거한 해석이며 법률 자문이 아니다. 번역 없음.
 - Status: Backlog
 - Source: Tirso de Molina, *El burlador de Sevilla*, Acto II in this printing (Jornada II in modern editions).
 

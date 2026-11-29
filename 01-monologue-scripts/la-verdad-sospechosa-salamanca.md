@@ -4,7 +4,7 @@
 - Situation: His father Don Beltrán has arranged a marriage for him in Madrid. To escape it, Don García claims he is already married, and invents on the spot an elaborate secret courtship in Salamanca: the play's famous "cuento", a lie so vivid his father believes it.
 - Word count: about 867
 - Text source: Internet Archive scan of *La verdad sospechosa* (Madrid, Imprenta de la Educación Pueril, 1850; the printing states it is reprinted from the 1634 author's edition, with scene divisions marked for the stage; no editor named; University of North Carolina at Chapel Hill copy, identifier laverdadsospecho00ruiz_1); OCR checked against the scanned page images, obvious scanning errors corrected. Original spelling.
-- Rights: Juan Ruiz de Alarcón died in 1639, past the 70-year term in Korea; the 1850 printing names no editor. This is a source-based reading, not legal advice. No translation.
+- Rights: 후안 루이스 데 알라르콘은 1639년에 사망해 한국의 저작권 보호기간 70년이 지났다. 1850년 인쇄본에는 편집자 표기가 없다. 이는 출처에 근거한 해석이며 법률 자문이 아니다. 번역 없음.
 - Status: Backlog
 - Source: Juan Ruiz de Alarcón y Mendoza, *La verdad sospechosa*, Acto II (scene with Don Beltrán).
 
