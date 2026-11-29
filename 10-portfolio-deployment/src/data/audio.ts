@@ -7,7 +7,7 @@ export interface AudioTake {
 
 /**
  * Voice and diction takes. `src` is either a direct, publicly playable file URL (mp3, m4a, ogg, wav)
- * or a path under public/, e.g. 'audio/diction-01.mp3'. Empty `src` renders as "link pending".
+ * or a path under public/, e.g. 'audio/diction-01.mp3'. Takes with an empty `src` are not shown; the Voice section appears once one has a `src`.
  */
 export const audioTakes: AudioTake[] = [
   {

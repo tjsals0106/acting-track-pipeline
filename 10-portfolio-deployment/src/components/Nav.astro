@@ -1,13 +1,17 @@
 ---
 import { profile } from '../data/profile';
+import { reels } from '../data/reels';
+import { audioTakes } from '../data/audio';
 import { url } from '../lib/url';
+import { youtubeId } from '../lib/youtube';
 
+const hasContact = profile.links.some((l) => l.href) || profile.representation.length > 0 || profile.stats.length > 0;
 const items = [
-  { label: 'Reels', href: url('/#reels') },
+  reels.some((r) => youtubeId(r.youtube)) && { label: 'Reels', href: url('/#reels') },
   { label: 'Scripts', href: url('/scripts/') },
-  { label: 'Voice', href: url('/#voice') },
-  { label: 'Contact', href: url('/#contact') },
-];
+  audioTakes.some((t) => t.src) && { label: 'Voice', href: url('/#voice') },
+  hasContact && { label: 'Contact', href: url('/#contact') },
+].filter((i): i is { label: string; href: string } => Boolean(i));
 ---
 
 <header class="fixed inset-x-0 top-0 z-40 border-b border-white/5 bg-ink/70 backdrop-blur-md">

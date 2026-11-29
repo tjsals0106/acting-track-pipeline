@@ -10,32 +10,39 @@ import { reels } from '../data/reels';
 import { audioTakes } from '../data/audio';
 import { url } from '../lib/url';
 import { sortScripts } from '../lib/scripts';
+import { youtubeId } from '../lib/youtube';
 
 const scripts = sortScripts(await getCollection('scripts'));
 const featured = scripts.slice(0, 6);
+const readyReels = reels.filter((r) => youtubeId(r.youtube));
+const readyTakes = audioTakes.filter((t) => t.src);
+const order = ['reels', 'scripts', 'voice'].filter((s) => (s === 'reels' ? readyReels.length : s === 'voice' ? readyTakes.length : true));
+const sectionIndex = (s: string) => String(order.indexOf(s) + 1).padStart(2, '0');
 ---
 
 <Base>
   <Hero />
 
+  {readyReels.length > 0 && (
   <section id="reels" class="mx-auto max-w-7xl scroll-mt-24 px-6 py-24 md:px-10 md:py-32" aria-labelledby="reels-title">
     <SectionHeader
       id="reels-title"
-      index="01"
+      index={sectionIndex('reels')}
       eyebrow="Monologue reel"
       title="Three registers, one take each."
       lede="Short self-tapes from the daily practice. Each piece is cut to hold a single objective and a single turn."
     />
     <div class="grid gap-x-8 gap-y-16 sm:grid-cols-2 lg:grid-cols-3">
-      {reels.map((reel, i) => <ReelCard reel={reel} index={i} />)}
+      {readyReels.map((reel, i) => <ReelCard reel={reel} index={i} />)}
     </div>
   </section>
+  )}
 
   <section id="scripts" class="border-t border-line bg-ink-2/60 scroll-mt-24" aria-labelledby="scripts-title">
     <div class="mx-auto max-w-7xl px-6 py-24 md:px-10 md:py-32">
       <SectionHeader
         id="scripts-title"
-        index="02"
+        index={sectionIndex('scripts')}
         eyebrow="Script archive"
         title="The text behind the take."
         lede="Original practice monologues with spine and beat analysis, plus full-text public-domain speeches from the English and Spanish classical repertoire with sources and rights notes."
@@ -47,16 +54,18 @@ const featured = scripts.slice(0, 6);
     </div>
   </section>
 
+  {readyTakes.length > 0 && (
   <section id="voice" class="mx-auto max-w-7xl scroll-mt-24 px-6 py-24 md:px-10 md:py-32" aria-labelledby="voice-title">
     <SectionHeader
       id="voice-title"
-      index="03"
+      index={sectionIndex('voice')}
       eyebrow="Voice & diction"
       title="Breath, phonation, articulation."
       lede="Raw takes from the vocal routine. Slow them down to hear the consonants."
     />
     <div class="border-b border-line md:ml-[25%]">
-      {audioTakes.map((take, i) => <AudioPlayer take={take} index={i} />)}
+      {readyTakes.map((take, i) => <AudioPlayer take={take} index={i} />)}
     </div>
   </section>
+  )}
 </Base>
