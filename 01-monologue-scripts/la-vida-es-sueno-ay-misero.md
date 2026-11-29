@@ -8,7 +8,7 @@
 - Status: Backlog
 - Source: Pedro Calderón de la Barca, *La vida es sueño*, Jornada I, Escena II.
 
-## Text
+## 대사
 
 ```text
 ¡Ay mísero de mí! ¡Ay infelice!
@@ -81,6 +81,6 @@ Que Dios le ha dado á un cristal,
 Á un pez, á un bruto y á un ave?
 ```
 
-## What the speech does
+## 이 대사의 역할
 
-The argument is a ladder: each creature is born freer than him. Build the four comparisons with rising injustice rather than volume, and let the final question be quiet and dangerous.
+논증은 사다리다. 모든 생명은 그보다 자유롭게 태어난다. 네 가지 비교를 목소리 크기가 아니라 커지는 부당함으로 쌓고, 마지막 질문은 조용하고 위험하게 두어라.

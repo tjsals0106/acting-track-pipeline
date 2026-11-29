@@ -8,7 +8,7 @@
 - Status: Backlog
 - Source: Lope de Vega, *Fuente Ovejuna*, Acto III (the edition prints no scene divisions).
 
-## Text
+## 대사
 
 ```text
 Por muchas razones,
@@ -84,6 +84,6 @@ aquel siglo de amazonas,
 eterno espanto del orbe.
 ```
 
-## What the speech does
+## 이 대사의 역할
 
-The speech is a prosecution. She strips the men of every category they hide behind: husband, father, noble, Spaniard, man. The insults escalate (sheep, hares, hens, half-men); keep the contempt specific, not shouted.
+이 대사는 기소다. 그녀는 남자들이 숨는 모든 범주, 남편, 아버지, 귀족, 스페인 사람, 남자를 하나씩 벗겨 낸다. 모욕은 점점 세진다(양, 토끼, 암탉, 반쪽짜리 남자). 경멸은 외치지 말고 구체적으로 유지하라.

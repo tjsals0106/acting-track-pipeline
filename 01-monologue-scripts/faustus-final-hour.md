@@ -8,7 +8,7 @@
 - Status: Backlog
 - Source: Christopher Marlowe, *The Tragical History of Doctor Faustus* (1604 text), final scene.
 
-## Text
+## 대사
 
 ```text
 Ah, Faustus,
@@ -71,6 +71,6 @@ Ugly hell, gape not! come not, Lucifer!
 I'll burn my books!--Ah, Mephistophilis!
 ```
 
-## What the speech does
+## 이 대사의 역할
 
-A real-time countdown. The clock gives you the beats, so let the speech speed up as the time runs out. Faustus keeps bargaining with God, then with the earth, then with the devils.
+실시간 카운트다운이다. 시계가 비트를 주므로 시간이 줄어들수록 대사가 빨라지게 하라. 포스터스는 신과, 다음엔 땅과, 그다음엔 악마들과 계속 흥정한다.

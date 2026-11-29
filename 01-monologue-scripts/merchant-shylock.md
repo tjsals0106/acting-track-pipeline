@@ -8,7 +8,7 @@
 - Status: Backlog
 - Source: William Shakespeare, *The Merchant of Venice*, Act III, Scene I.
 
-## Text
+## 대사
 
 ```text
 He hath disgraced me, and hindered
@@ -30,6 +30,6 @@ The villany you teach me, I will execute; and it
 shall go hard but I will better the instruction.
 ```
 
-## What the speech does
+## 이 대사의 역할
 
-Shylock answers the men who mock him by listing what he shares with them as a human being, then turns that sameness into a case for revenge. The speech moves from argument to menace.
+샤일록은 자신을 조롱하는 남자들에게 인간으로서 그들과 공유하는 것을 열거하며 답하고, 그 같음을 복수의 근거로 뒤집는다. 대사는 논증에서 위협으로 옮겨 간다.

@@ -8,7 +8,7 @@
 - Status: Backlog
 - Source: William Shakespeare, *Hamlet*, Act II, Scene II.
 
-## Text
+## 대사
 
 ```text
 O, what a rogue and peasant slave am I!
@@ -72,6 +72,6 @@ More relative than this. The play's the thing
 Wherein I'll catch the conscience of the king.
 ```
 
-## What the speech does
+## 이 대사의 역할
 
-After watching an actor weep over a story, Hamlet attacks himself for doing nothing, then decides to test the king with a play. A self-beating build with a clear turn into a plan.
+한 배우가 이야기에 눈물 흘리는 것을 본 뒤, 햄릿은 아무것도 하지 않는 자신을 공격하고 연극으로 왕을 시험하기로 한다. 자책이 쌓이다가 분명하게 계획으로 전환된다.

@@ -8,7 +8,7 @@
 - Status: Backlog
 - Source: Tirso de Molina, *El burlador de Sevilla*, Acto II in this printing (Jornada II in modern editions).
 
-## Text
+## 대사
 
 ```text
 Y la voz se fue.
@@ -57,6 +57,6 @@ con el engaño y cautela
 que en Nápoles á Isabela.
 ```
 
-## What the speech does
+## 이 대사의 역할
 
-The creed of the Burlador in one page: "es burlar una muger, / y dejarla sin honor." He reads Doña Ana's secret letter as a menu, not a trust, and the pleasure he takes in the trick ("Ya de la burla me rio") is the engine of the whole play. The cut ends as his servant Catalinón enters.
+난봉꾼의 신조가 한 페이지에 담겼다: "es burlar una muger, / y dejarla sin honor." 그는 도냐 아나의 비밀 편지를 믿음의 증표가 아니라 메뉴판처럼 읽고, 속임수에서 얻는 쾌감("Ya de la burla me rio")이 극 전체의 동력이다. 발췌는 하인 카탈리논이 들어오는 데서 끝난다.

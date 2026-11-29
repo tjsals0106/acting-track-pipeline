@@ -8,7 +8,7 @@
 - Status: Backlog
 - Source: José Zorrilla, *Don Juan Tenorio*, Parte segunda, Acto I, Escena III.
 
-## Text
+## 대사
 
 ```text
 Mi buen padre empleó en esto
@@ -99,6 +99,6 @@ no mantiene su escultura!
 fué creación de mi afán?
 ```
 
-## What the speech does
+## 이 대사의 역할
 
-The only scene where Don Juan drops the performance. The mockery ("buena sepultura os di") curdles into memory; by the time he addresses the marble he is speaking to a person, not a statue. The shiver at the end belongs to him, not to the audience.
+돈 후안이 연기를 내려놓는 유일한 장면이다. 조롱("buena sepultura os di")은 기억으로 변해 가고, 대리석에 말을 걸 즈음에는 석상이 아니라 한 사람에게 말하고 있다. 마지막의 전율은 관객이 아니라 그의 것이다.

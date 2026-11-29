@@ -8,7 +8,7 @@
 - Status: Backlog
 - Source: William Shakespeare, *Richard III*, Act I, Scene I.
 
-## Text
+## 대사
 
 ```text
 Now is the winter of our discontent
@@ -44,6 +44,6 @@ I am determined to prove a villain    ·faa030·
 And hate the idle pleasures of these days.
 ```
 
-## What the speech does
+## 이 대사의 역할
 
-Richard speaks to the audience after the wars end, mocking peacetime and his own body, then announces that he will make himself a villain. Charm and menace shared directly with the house.
+리처드는 전쟁이 끝난 뒤 관객에게 말하며 평화의 시절과 자기 몸을 조롱하고, 스스로 악당이 되겠다고 선언한다. 매력과 위협을 객석과 직접 나눈다.

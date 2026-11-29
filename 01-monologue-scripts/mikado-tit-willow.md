@@ -8,7 +8,7 @@
 - Status: Backlog
 - Source: W. S. Gilbert and Arthur Sullivan, *The Mikado*, Act II.
 
-## Text
+## 대사
 
 ```text
 On a tree by a river a little tom-tit
@@ -39,6 +39,6 @@ Though I probably shall not exclaim as I die,
 "Oh, willow, titwillow, titwillow!"
 ```
 
-## What the speech does
+## 이 대사의 역할
 
-A seduction disguised as a children's song. Ko-Ko is faking heartbreak to survive, but the song only lands if the bird story is told with complete sincerity. The last verse is the pitch: her move.
+동요로 위장한 유혹이다. 코코는 살아남으려고 상심을 가장하지만, 새 이야기를 완전히 진심으로 들려줘야만 노래가 먹힌다. 마지막 절이 제안이다. 이제 그녀 차례다.

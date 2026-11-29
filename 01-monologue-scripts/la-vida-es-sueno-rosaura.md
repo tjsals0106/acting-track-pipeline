@@ -8,7 +8,7 @@
 - Status: Backlog
 - Source: Pedro Calderón de la Barca, *La vida es sueño*, Jornada I, Escena I.
 
-## Text
+## 대사
 
 ```text
 Hipogrifo violento
@@ -35,6 +35,6 @@ Bien mi suerte lo dice;
 ¿Mas dónde halló piedad un infelice?
 ```
 
-## What the speech does
+## 이 대사의 역할
 
-Rosaura arrives already wronged, and the speech is a single climb of images: beast, labyrinth, mountain, then the turn to Poland itself. Keep the rhetoric tight; the last question should land as genuine hurt, not declamation.
+로사우라는 이미 상처 입은 채 도착하고, 대사는 짐승, 미로, 산, 그리고 폴란드 자체로 향하는 하나의 이미지 오르막이다. 수사는 단단하게 유지하라. 마지막 질문은 웅변이 아니라 진짜 상처로 꽂혀야 한다.

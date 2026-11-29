@@ -8,7 +8,7 @@
 - Status: Backlog
 - Source: William Shakespeare, *King Lear*, Act I, Scene II.
 
-## Text
+## 대사
 
 ```text
 Thou, nature, art my goddess; to thy law
@@ -35,6 +35,6 @@ Shall top the legitimate. I grow; I prosper:
 Now, gods, stand up for bastards!
 ```
 
-## What the speech does
+## 이 대사의 역할
 
-Edmund talks himself into ambition. He is funny and sharp, and it should feel like he is sharing the plan with the audience. The turn is the last line, where the plan becomes a prayer.
+에드먼드는 스스로를 야망으로 몰아간다. 그는 재미있고 날카로우며, 관객과 계획을 나누는 느낌이어야 한다. 전환점은 계획이 기도가 되는 마지막 줄이다.

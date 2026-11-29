@@ -8,7 +8,7 @@
 - Status: Backlog
 - Source: Leandro Fernández de Moratín, *El sí de las niñas*, Acto III, Escena XIII. Two short replies by Don Carlos and Doña Irene between the paragraphs removed.
 
-## Text
+## 대사
 
 ```text
 Yo pude separarlos para siempre, y gozar tranquilamente la
@@ -25,6 +25,6 @@ se debe fiar en el sí de las niñas... Por una casualidad he sabido á
 tiempo el error en que estaba. ¡Ay de aquellos que lo saben tarde!
 ```
 
-## What the speech does
+## 이 대사의 역할
 
-He wins the scene by losing it well. The first paragraph is private pain admitted out loud; the second is the moral of the play, spoken by a man who has just paid for the lesson. Resist sentimentality.
+그는 잘 짐으로써 장면을 이긴다. 첫 단락은 소리 내어 인정하는 사적인 고통이고, 둘째 단락은 방금 그 교훈의 값을 치른 남자가 말하는 극의 교훈이다. 감상에 빠지지 마라.

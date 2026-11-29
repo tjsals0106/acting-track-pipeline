@@ -8,7 +8,7 @@
 - Status: Backlog
 - Source: William Shakespeare, *Macbeth*, Act V, Scene V.
 
-## Text
+## 대사
 
 ```text
 To-morrow, and to-morrow, and to-morrow,
@@ -23,6 +23,6 @@ Told by an idiot, full of sound and fury,
 Signifying nothing.
 ```
 
-## What the speech does
+## 이 대사의 역할
 
-Macbeth hears of his wife's death and answers with a short, flat meditation on time and the emptiness of life. Play it as exhaustion, not rage: the speech is a retreat from feeling.
+아내의 죽음을 들은 맥베스는 시간과 삶의 공허에 관한 짧고 건조한 명상으로 답한다. 분노가 아니라 탈진으로 연기하라. 이 대사는 감정에서 물러나는 것이다.

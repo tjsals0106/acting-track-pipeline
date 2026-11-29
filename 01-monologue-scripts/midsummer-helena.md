@@ -8,7 +8,7 @@
 - Status: Backlog
 - Source: William Shakespeare, *A Midsummer Night's Dream*, Act I, Scene I.
 
-## Text
+## 대사
 
 ```text
 How happy some o'er other some can be!
@@ -29,6 +29,6 @@ As waggish boys in game themselves forswear,
 So the boy Love is perjured every where:
 ```
 
-## What the speech does
+## 이 대사의 역할
 
-Helena, alone, complains that love is blind and unfair, since Demetrius ignores her though she is as attractive as Hermia. Comic self-pity that turns into a plan.
+홀로 남은 헬레나는 자신이 허미아만큼 매력적인데도 디미트리어스가 외면한다며 사랑은 눈멀고 불공평하다고 한탄한다. 우스꽝스러운 자기연민이 계획으로 바뀐다.

@@ -8,7 +8,7 @@
 - Status: Backlog
 - Source: William Shakespeare, *As You Like It*, Act II, Scene VII.
 
-## Text
+## 대사
 
 ```text
 All the world's a stage,
@@ -41,6 +41,6 @@ Is second childishness and mere oblivion,
 Sans teeth, sans eyes, sans taste, sans every thing.
 ```
 
-## What the speech does
+## 이 대사의 역할
 
-Jaques lays out the stages of a human life as a set of roles, from infant to old age. A witty, reflective speech with a bleak end; watch for the changing tone of each age.
+제이퀴즈는 인간의 일생을 갓난아기부터 노년까지 일련의 배역으로 펼쳐 보인다. 재치 있고 사색적이지만 끝은 암울한 대사다. 나이마다 바뀌는 어조에 주목하라.

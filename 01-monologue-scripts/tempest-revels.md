@@ -8,7 +8,7 @@
 - Status: Backlog
 - Source: William Shakespeare, *The Tempest*, Act IV, Scene I.
 
-## Text
+## 대사
 
 ```text
 Our revels now are ended. These our actors,
@@ -24,6 +24,6 @@ As dreams are made on; and our little life
 Is rounded with a sleep.
 ```
 
-## What the speech does
+## 이 대사의 역할
 
-Prospero stops a show he made for the young lovers and tells them that the world, like the show, will fade. A sudden shift from performance to private weariness.
+프로스페로는 젊은 연인들을 위해 만든 공연을 멈추고, 세상도 이 공연처럼 사라질 것이라고 말한다. 연기에서 사적인 피로로의 갑작스러운 전환이다.

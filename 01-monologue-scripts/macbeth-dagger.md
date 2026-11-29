@@ -8,7 +8,7 @@
 - Status: Backlog
 - Source: William Shakespeare, *Macbeth*, Act II, Scene I.
 
-## Text
+## 대사
 
 ```text
 Is this a dagger which I see before me,
@@ -45,6 +45,6 @@ Hear it not, Duncan, for it is a knell
 That summons thee to heaven, or to hell.
 ```
 
-## What the speech does
+## 이 대사의 역할
 
-Alone before the murder, Macbeth sees a floating dagger and argues with his own imagination while the night and the bell push him toward the act. A speech of rising fear that tips into resolve.
+살인을 앞두고 홀로, 맥베스는 떠 있는 단검을 보고 자신의 상상과 다투는 사이 밤과 종소리가 그를 행동으로 떠민다. 커지는 공포가 결심으로 기우는 대사다.

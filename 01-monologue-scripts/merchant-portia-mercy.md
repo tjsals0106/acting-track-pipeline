@@ -8,7 +8,7 @@
 - Status: Backlog
 - Source: William Shakespeare, *The Merchant of Venice*, Act IV, Scene I.
 
-## Text
+## 대사
 
 ```text
 The quality of mercy is not strain'd,
@@ -35,6 +35,6 @@ Which if thou follow, this strict court of Venice
 Must needs give sentence 'gainst the merchant there.
 ```
 
-## What the speech does
+## 이 대사의 역할
 
-Disguised as a lawyer in court, Portia asks Shylock to show mercy and describes mercy as stronger than law. A calm, public plea that is also a tactic.
+법정에서 변호사로 변장한 포셔는 샤일록에게 자비를 베풀라고 청하며 자비가 법보다 강하다고 말한다. 차분하고 공개적인 호소이자 하나의 전술이다.

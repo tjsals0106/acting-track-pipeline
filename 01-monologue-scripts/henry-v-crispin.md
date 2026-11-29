@@ -8,7 +8,7 @@
 - Status: Backlog
 - Source: William Shakespeare, *Henry V*, Act IV, Scene III.
 
-## Text
+## 대사
 
 ```text
 What's he that wishes so?
@@ -63,6 +63,6 @@ And hold their manhoods cheap whiles any speaks
 That fought with us upon Saint Crispin's day.
 ```
 
-## What the speech does
+## 이 대사의 역할
 
-Before a battle where his army is outnumbered, the king refuses extra men and tells the camp that those who fight will be honored for the rest of their lives. A speech for a crowd; he is selling courage.
+수적으로 열세인 전투를 앞두고, 왕은 병력 증원을 거부하며 싸우는 자들은 평생 영예를 누릴 것이라고 진영에 말한다. 군중을 위한 대사다. 그는 용기를 팔고 있다.

@@ -8,7 +8,7 @@
 - Status: Backlog
 - Source: William Shakespeare, *Romeo and Juliet*, Act III, Scene II.
 
-## Text
+## 대사
 
 ```text
 Gallop apace, you fiery-footed steeds,
@@ -44,6 +44,6 @@ To an impatient child that hath new robes
 And may not wear them.
 ```
 
-## What the speech does
+## 이 대사의 역할
 
-Juliet, alone, wills the day to end so night and Romeo will come. Impatient, bodily, and hopeful, with a young woman's private joy that she must hide from everyone else.
+홀로 남은 줄리엣은 밤과 로미오가 오도록 하루가 끝나기를 재촉한다. 조급하고, 몸으로 느끼고, 희망에 차 있으며, 다른 모든 이에게 숨겨야 하는 젊은 여인의 은밀한 기쁨이 있다.

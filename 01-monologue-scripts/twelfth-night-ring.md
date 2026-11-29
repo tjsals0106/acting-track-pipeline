@@ -8,7 +8,7 @@
 - Status: Backlog
 - Source: William Shakespeare, *Twelfth Night*, Act II, Scene II.
 
-## Text
+## 대사
 
 ```text
 I left no ring with her: what means this lady?
@@ -38,6 +38,6 @@ O time! thou must untangle this, not I;
 It is too hard a knot for me to untie!
 ```
 
-## What the speech does
+## 이 대사의 역할
 
-Viola, disguised as a man, realizes Olivia has fallen for her and works through the problem aloud. Light and quick, with real feeling underneath the comedy.
+남장한 바이올라는 올리비아가 자신에게 반했다는 것을 깨닫고 소리 내어 문제를 풀어 나간다. 가볍고 빠르게, 희극 아래에 진짜 감정을 두어라.

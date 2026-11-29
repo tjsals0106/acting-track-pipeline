@@ -8,7 +8,7 @@
 - Status: Backlog
 - Source: Pedro Calderón de la Barca, *La vida es sueño*, Jornada II, Escena XIX.
 
-## Text
+## 대사
 
 ```text
 Es verdad; pues reprimamos
@@ -52,6 +52,6 @@ Que toda la vida es sueño,
 Y los sueños sueños son.
 ```
 
-## What the speech does
+## 이 대사의 역할
 
-Do not start at wisdom; start at resolution. The catalogue of dreamers (king, rich man, poor man) is an argument he talks himself into, and the last four lines are the still point of the whole play.
+지혜에서 시작하지 말고 결심에서 시작하라. 꿈꾸는 자들의 목록(왕, 부자, 가난한 자)은 그가 스스로를 설득해 가는 논증이며, 마지막 네 줄은 극 전체의 고요한 중심이다.

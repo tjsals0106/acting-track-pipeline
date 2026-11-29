@@ -37,8 +37,8 @@ export function scriptMeta(entry: CollectionEntry<'scripts'>): ScriptMeta {
       .split(/\n\s*\n/)
       .map((b) => b.trim())
       .find((b) => b && !b.startsWith('#') && !b.startsWith('-')) ?? null;
-  const spine = section(body, 'Spine');
-  const text = section(body, 'Text') ?? body;
+  const spine = section(body, '척추') ?? section(body, 'Spine');
+  const text = section(body, '대사') ?? section(body, 'Text') ?? body;
   const words = text.split(/\s+/).filter(Boolean).length;
   const ko = scriptsKo[entry.id];
   if (ko) {

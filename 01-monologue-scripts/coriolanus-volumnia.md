@@ -8,7 +8,7 @@
 - Status: Backlog
 - Source: William Shakespeare, *Coriolanus*, Act V, Scene III.
 
-## Text
+## 대사
 
 ```text
 Nay, go not from us thus.
@@ -60,6 +60,6 @@ Does reason our petition with more strength
 Than thou hast to deny 't.
 ```
 
-## What the speech does
+## 이 대사의 역할
 
-Volumnia moves from reasoning to pressure to guilt. He does not answer, so she keeps raising the cost. Watch for the moment she stops asking and takes the next step of kneeling.
+볼럼니아는 설득에서 압박으로, 다시 죄책감으로 옮겨 간다. 아들이 대답하지 않으니 그녀는 대가를 계속 높인다. 부탁을 멈추고 무릎을 꿇는 다음 단계로 넘어가는 순간을 찾아라.

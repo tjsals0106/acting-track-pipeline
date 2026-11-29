@@ -8,7 +8,7 @@
 - Status: Backlog
 - Source: William Shakespeare, *King John*, Act III, Scene IV.
 
-## Text
+## 대사
 
 ```text
 Grief fills the room up of my absent child,
@@ -26,6 +26,6 @@ My life, my joy, my food, my all the world!
 My widow-comfort, and my sorrows' cure!
 ```
 
-## What the speech does
+## 이 대사의 역할
 
-Constance answers the call to be calm by describing how her grief takes the place of her child. Keep the first lines simple and low. The last four lines are where it gets away from her.
+콘스턴스는 진정하라는 말에, 슬픔이 어떻게 아이의 자리를 대신하는지 묘사하며 답한다. 첫 줄들은 단순하고 낮게 유지하라. 마지막 네 줄에서 감정이 그녀를 벗어난다.

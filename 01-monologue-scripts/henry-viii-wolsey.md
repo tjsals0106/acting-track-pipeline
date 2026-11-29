@@ -8,7 +8,7 @@
 - Status: Backlog
 - Source: William Shakespeare, *Henry VIII*, Act III, Scene II.
 
-## Text
+## 대사
 
 ```text
 Farewell! a long farewell, to all my greatness!
@@ -35,6 +35,6 @@ And when he falls, he falls like Lucifer,
 Never to hope again.
 ```
 
-## What the speech does
+## 이 대사의 역할
 
-A powerful man learns how fast it can go. Play the first lines as a quiet summing up, then let the "I hate ye" lines break through before he goes still again.
+권력자가 모든 것이 얼마나 빨리 사라질 수 있는지 깨닫는다. 첫 줄들은 조용한 정리로 연기하고, "I hate ye" 대목에서 감정이 뚫고 나오게 한 뒤 다시 고요해져라.

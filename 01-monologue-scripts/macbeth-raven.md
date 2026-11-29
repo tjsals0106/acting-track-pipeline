@@ -8,7 +8,7 @@
 - Status: Backlog
 - Source: William Shakespeare, *Macbeth*, Act I, Scene V.
 
-## Text
+## 대사
 
 ```text
 The raven himself is hoarse
@@ -30,6 +30,6 @@ Nor heaven peep through the blanket of the dark,
 To cry 'Hold, hold!'
 ```
 
-## What the speech does
+## 이 대사의 역할
 
-Lady Macbeth calls on dark forces to strip away her softness so she can help carry out the killing. Physical and fast, with a hard turn at the end into a prayer for night.
+맥베스 부인은 살인을 해낼 수 있도록 자신의 연약함을 벗겨 달라고 어둠의 힘을 부른다. 몸을 쓰고 빠르게, 마지막에는 밤을 향한 기도로 단호하게 전환한다.

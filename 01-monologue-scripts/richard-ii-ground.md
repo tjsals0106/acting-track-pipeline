@@ -8,7 +8,7 @@
 - Status: Backlog
 - Source: William Shakespeare, *Richard II*, Act III, Scene II.
 
-## Text
+## 대사
 
 ```text
 For God's sake, let us sit upon the ground
@@ -36,6 +36,6 @@ Taste grief, need friends: subjected thus,
 How can you say to me, I am a king?
 ```
 
-## What the speech does
+## 이 대사의 역할
 
-Richard turns grief into poetry, then notices the poetry cannot save him. The last three lines drop the performance. End plain, as a man asking a real question.
+리처드는 슬픔을 시로 바꾸다가, 그 시가 자신을 구할 수 없음을 깨닫는다. 마지막 세 줄은 연기를 내려놓는다. 진짜 질문을 던지는 한 사람으로서 담백하게 끝내라.

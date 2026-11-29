@@ -8,7 +8,7 @@
 - Status: Backlog
 - Source: William Shakespeare, *Julius Caesar*, Act III, Scene II.
 
-## Text
+## 대사
 
 ```text
 Romans, countrymen, and lovers! hear me for my cause,
@@ -33,6 +33,6 @@ that will not love his country? If any, speak; for him have
 I offended. I pause for a reply.
 ```
 
-## What the speech does
+## 이 대사의 역할
 
-Brutus argues like a man who has already convinced himself. Keep it clean and logical, with no heat. The risk is sounding too sure, so find the one place where he needs the crowd to agree.
+브루투스는 이미 스스로를 설득한 사람처럼 논증한다. 열기 없이 깔끔하고 논리적으로 유지하라. 위험은 지나치게 확신에 차 보이는 것이니, 그가 군중의 동의를 필요로 하는 한 지점을 찾아라.

@@ -8,7 +8,7 @@
 - Status: Backlog
 - Source: Christopher Marlowe, *The Tragical History of Doctor Faustus* (1604 text).
 
-## Text
+## 대사
 
 ```text
 Was this the face that launch'd a thousand ships,
@@ -26,6 +26,6 @@ Yea, I will wound Achilles in the heel,
 And then return to Helen for a kiss.
 ```
 
-## What the speech does
+## 이 대사의 역할
 
-This is love and self-deception in one speech. The kiss makes him feel immortal, and each promise after it gets bigger. Play the pleasure, and let the audience see what it costs him.
+사랑과 자기기만이 한 대사에 담겨 있다. 입맞춤은 그를 불멸처럼 느끼게 하고, 그 뒤의 약속은 점점 커진다. 쾌락을 연기하되, 그 대가를 관객이 보게 하라.

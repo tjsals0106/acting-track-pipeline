@@ -8,7 +8,7 @@
 - Status: Backlog
 - Source: Juan Ruiz de Alarcón y Mendoza, *La verdad sospechosa*, Acto II (scene with Don Beltrán).
 
-## Text
+## 대사
 
 ```text
 (Aparte: Agora os he menester,
@@ -203,6 +203,6 @@ por mejor tenerme muerto,
 que vivo y con mujer noble.
 ```
 
-## What the speech does
+## 이 대사의 역할
 
-The great set piece of Spanish Golden Age comedy: a liar cornered into performing his gift at full power. The invention escalates from a pretty girl glimpsed in a coach to a pistol shot, a siege, and a forced wedding, each disaster narrated with the relish of someone discovering the story as he tells it. Don Beltrán believes every word, which is the play's joke: the suspected truth.
+스페인 황금세기 희극의 대표적인 장면으로, 궁지에 몰린 거짓말쟁이가 자기 재능을 최대치로 발휘한다. 지어낸 이야기는 마차에서 언뜻 본 아름다운 아가씨에서 총성, 포위, 강제 결혼으로 커지고, 그는 이야기를 하면서 발견하는 사람처럼 신나게 각 재난을 풀어놓는다. 돈 벨트란이 한 마디도 빠짐없이 믿는다는 것이 이 극의 농담, 곧 '의심스러운 진실'이다.

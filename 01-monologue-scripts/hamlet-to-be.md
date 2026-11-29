@@ -8,7 +8,7 @@
 - Status: Backlog
 - Source: William Shakespeare, *Hamlet*, Act III, Scene I.
 
-## Text
+## 대사
 
 ```text
 To be, or not to be: that is the question:
@@ -48,6 +48,6 @@ The fair Ophelia! Nymph, in thy orisons
 Be all my sins remember'd.
 ```
 
-## What the speech does
+## 이 대사의 역할
 
-Hamlet weighs whether to endure life or end it, and what fear of the unknown does to action. A long thought that keeps changing direction; look for where each argument fails.
+햄릿은 삶을 견딜지 끝낼지, 그리고 미지에 대한 두려움이 행동에 무엇을 하는지 저울질한다. 방향을 계속 바꾸는 긴 생각이니, 각 논리가 어디서 무너지는지 찾아라.

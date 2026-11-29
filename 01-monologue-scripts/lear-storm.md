@@ -8,7 +8,7 @@
 - Status: Backlog
 - Source: William Shakespeare, *King Lear*, Act III, Scene II.
 
-## Text
+## 대사
 
 ```text
 Blow, winds, and crack your cheeks! rage! blow!
@@ -33,6 +33,6 @@ Your high-engender'd battles 'gainst a head
 So old and white as this. O! O! 'tis foul!
 ```
 
-## What the speech does
+## 이 대사의 역할
 
-Lear shouts at the storm as if it were a court that owes him nothing. Start big, then let the lines about his daughters turn the rage into hurt. Do not stay at full volume the whole way.
+리어는 자신에게 아무것도 빚지지 않은 법정이라도 되는 듯 폭풍에 대고 소리친다. 크게 시작하되, 딸들에 관한 대목에서 분노가 상처로 바뀌게 하라. 끝까지 최대 음량을 유지하지 마라.

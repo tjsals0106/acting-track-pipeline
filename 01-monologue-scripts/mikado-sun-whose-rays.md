@@ -8,7 +8,7 @@
 - Status: Backlog
 - Source: W. S. Gilbert and Arthur Sullivan, *The Mikado*, Act II.
 
-## Text
+## 대사
 
 ```text
 The sun whose rays
@@ -48,6 +48,6 @@ We're very wide awake,
 The moon and I!
 ```
 
-## What the speech does
+## 이 대사의 역할
 
-The comedy is that she believes every word. The second verse lets her be generous to the moon, because generosity costs her nothing.
+그녀가 한 마디도 빠짐없이 믿는다는 것이 이 장면의 희극이다. 둘째 절에서는 달에게 너그러워지는데, 너그러움이 그녀에게 아무 비용도 들지 않기 때문이다.

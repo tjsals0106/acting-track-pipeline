@@ -8,7 +8,7 @@
 - Status: Backlog
 - Source: William Shakespeare, *Julius Caesar*, Act III, Scene II.
 
-## Text
+## 대사
 
 ```text
 Friends, Romans, countrymen, lend me your ears;
@@ -48,6 +48,6 @@ My heart is in the coffin there with Cæsar,
 And I must pause till it come back to me.
 ```
 
-## What the speech does
+## 이 대사의 역할
 
-Antony says "honourable man" until it stops meaning anything. Each repeat should land harder and more bitter than the one before. The pause at the end is the plan working.
+안토니는 "honourable man"이 아무 의미도 없어질 때까지 반복한다. 반복할 때마다 앞보다 더 세고 더 쓰라리게 꽂혀야 한다. 마지막의 멈춤은 계획이 먹혀드는 순간이다.

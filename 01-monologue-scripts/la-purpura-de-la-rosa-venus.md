@@ -8,7 +8,7 @@
 - Status: Backlog
 - Source: Pedro Calderón de la Barca, *La púrpura de la rosa* (zarzuela), Jornada única. The sleeping Adonis's interjections removed.
 
-## Text
+## 대사
 
 ```text
 ¿Qué género de ánsia,
@@ -65,6 +65,6 @@ He de ver...
 Si hallo el descanso donde le perdí.
 ```
 
-## What the speech does
+## 이 대사의 역할
 
-A goddess talking herself out of murder. The recurring refrain ("he de ver si hallo el descanso donde le perdí") is her attempt to stay calm; each verse breaks it a little more.
+살인을 단념하려고 스스로를 설득하는 여신이다. 반복되는 후렴("he de ver si hallo el descanso donde le perdí")은 평정을 지키려는 시도이고, 절이 거듭될수록 조금씩 깨진다.

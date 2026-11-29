@@ -8,7 +8,7 @@
 - Status: Backlog
 - Source: William Shakespeare, *Othello*, Act V, Scene II.
 
-## Text
+## 대사
 
 ```text
 It is the cause, it is the cause, my soul:
@@ -28,6 +28,6 @@ I cannot give it vital growth again,
 It must needs wither: I'll smell it on the tree.
 ```
 
-## What the speech does
+## 이 대사의 역할
 
-Othello stands over his sleeping wife, tells himself the killing is a matter of justice, and cannot stop looking at her. Quiet, controlled, with cracks as tenderness breaks through.
+오셀로는 잠든 아내를 내려다보며 이 살인이 정의의 문제라고 스스로에게 말하고, 그녀에게서 눈을 떼지 못한다. 조용하고 통제되어 있되, 애틋함이 비집고 나오며 금이 간다.

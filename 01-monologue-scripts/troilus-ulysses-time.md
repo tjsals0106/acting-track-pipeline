@@ -8,7 +8,7 @@
 - Status: Backlog
 - Source: William Shakespeare, *Troilus and Cressida*, Act III, Scene III.
 
-## Text
+## 대사
 
 ```text
 Time hath, my lord, a wallet at his back
@@ -48,6 +48,6 @@ And give to dust that is a little gilt
 More laud than gilt o'er-dusted.
 ```
 
-## What the speech does
+## 이 대사의 역할
 
-Ulysses persuades with pictures: a wallet, a rusty mail, a tide, a host at the door. Pick one clear action for each picture and let the argument build toward the warning in the last lines.
+율리시스는 그림으로 설득한다. 자루, 녹슨 갑옷, 밀물, 문간의 주인. 그림마다 분명한 행동 하나를 고르고, 논증이 마지막 줄의 경고를 향해 쌓이게 하라.
